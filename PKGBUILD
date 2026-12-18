@@ -1,7 +1,7 @@
 # Note: After installation must me enabled service 'sudo systemctl enable --now vpnagentd.service'
 pkgname=cisco-secure-client
-pkgver=5.1.17.3394
-pkgrel=2
+pkgver=5.1.21.2728
+pkgrel=1
 pkgdesc='Cisco AnyConnect Secure Mobility Client'
 url='https://www.cisco.com/site/us/en/products/security/secure-client/index.html'
 arch=('x86_64')
@@ -22,7 +22,7 @@ source=(
     "https://archive.org/download/cisco-secure-client-linux64-${pkgver}/cisco-secure-client-linux64-${pkgver}-predeploy-deb-k9.tgz"
 )
 
-sha256sums=('5c4cafb4694e64cbf041481f5df3d70389399926f8aa2a469d480c0555b58c2c')
+sha256sums=('0c461b9cdb9e832b1e4f2ff3e2d7da6480b326967c8470821cd3f78c4a075b4c')
 
 prepare() {
     cd "$srcdir"
